@@ -18,8 +18,8 @@ const Projects = () => {
       tech: ["React", "Node.js", "MongoDB", "Express", "TailwindCSS"],
       gradient: "from-purple-500 to-pink-500",
       icon: "🎓",
-      liveLink: "https://vercel.com/ayans-projects-fc5a8d73",
-      githubLink: "https://github.com/DeveloperAyan09",
+      liveLink: "https://eduverse-fullstack.onrender.com/",
+      githubLink: "https://github.com/DeveloperAyan09/eduverse",
     },
 
     {
@@ -29,8 +29,8 @@ const Projects = () => {
       tech: ["React", "Redux", "Hooks", "Local Storage"],
       gradient: "from-green-500 to-emerald-500",
       icon: "✅",
-      liveLink: "https://vercel.com/ayans-projects-fc5a8d73",
-      githubLink: "https://github.com/DeveloperAyan09",
+      liveLink: "https://todo-redux-fawn-pi.vercel.app/",
+      githubLink: "https://github.com/DeveloperAyan09/TODO-REDUX",
     },
 
     {
@@ -40,8 +40,8 @@ const Projects = () => {
       tech: ["React", "TailwindCSS", "Animations", "Responsive"],
       gradient: "from-orange-500 to-red-500",
       icon: "🚀",
-      liveLink: "https://vercel.com/ayans-projects-fc5a8d73",
-      githubLink: "https://github.com/DeveloperAyan09",
+      liveLink: "https://portfolio-project-three-topaz.vercel.app/",
+      githubLink: "https://github.com/DeveloperAyan09/portfolio-project",
     },
   ];
 
